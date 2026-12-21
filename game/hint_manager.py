@@ -43,4 +43,3 @@ class HintManager:
         
         return self.secret_word[index]
 
-# dfdfsdfdskjf

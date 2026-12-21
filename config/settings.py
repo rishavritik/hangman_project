@@ -25,5 +25,5 @@ class Settings:
         self.input_letter_length = 1  # Expected length of the input letter from the player
         self.max_attempt_time = 5  # Maximum time allowed for each attempt (in seconds)
         self.per_attempt_time = 5 # Time allowed for each attempt (in seconds)  
-        self.max_attempts = 5  # Maximum number of attempts allowed for the player
+
 settings = Settings()
